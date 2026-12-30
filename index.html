@@ -2,98 +2,185 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DAR AL FAKHHAR</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAR AL FAKHHAR - Poterie Marocaine</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <style>
-body{background:#faf6f0;color:#493326}
-.bg-brown{background:#75472f}
-.text-brown{color:#75472f}
-.btn-brown{background:#75472f;color:white}
-.btn-brown:hover{background:#493326;color:white}
-.hero{min-height:430px;color:white;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url("https://images.pexels.com/photos/32422996/pexels-photo-32422996/free-photo-of-artisan-creating-pottery-in-marrakech-studio.jpeg?auto=compress&dpr=1&w=1400") center/cover}
-.card img{height:210px;object-fit:cover}
-.gallery img{height:230px;object-fit:cover}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#faf6f0;color:#493326}
+header{background:#75472f;color:#fff;text-align:center;padding:30px 10px}
+header h1{font-size:36px;letter-spacing:3px;margin:0}
+header p{letter-spacing:2px;margin:8px 0 0}
+nav{background:#e7d5bf;padding:16px 8px;text-align:center;position:sticky;top:0;z-index:10}
+nav a{color:#493326;text-decoration:none;margin:8px;font-weight:bold;font-size:14px}
+nav a:hover{color:#a05b32}
+.hero{min-height:450px;padding:105px 20px;text-align:center;color:#fff;background:linear-gradient(rgba(0,0,0,.38),rgba(0,0,0,.38)),url("https://images.pexels.com/photos/32422996/pexels-photo-32422996/free-photo-of-artisan-creating-pottery-in-marrakech-studio.jpeg?auto=compress&dpr=1&w=1400");background-size:cover;background-position:center}
+.hero h2{font-size:42px;color:#fff}
+.hero p{font-size:18px;line-height:1.8}
+.btn-main{display:inline-block;background:#a05b32;color:#fff;padding:14px 26px;border-radius:30px;text-decoration:none;margin-top:18px;font-weight:bold;border:0}
+.btn-main:hover{background:#493326;color:#fff}
+section{padding:65px 20px}
+.section-title{text-align:center;margin-bottom:15px;font-size:31px;color:#75472f}
+.subtitle{text-align:center;max-width:750px;margin:0 auto 40px;line-height:1.8;font-size:17px}
+.category,.advantage{background:#eee0ce;padding:30px 20px;text-align:center;border-radius:16px;height:100%}
+.category h3,.advantage h3{color:#75472f}
+.products,.advantages,.contact{background:#eee0ce}
+.card{border:0;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px #d6c5b2;height:100%;transition:.3s;background:#fff}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:210px;object-fit:cover}
+.price{font-size:22px;font-weight:bold;color:#a05b32}
+.badge-promo{background:#a05b32;color:#fff;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:auto}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:16px;box-shadow:0 3px 10px #d6c5b2}
+.offers{text-align:center;background:#75472f;color:#fff}
+.offers h2{font-size:32px}
+.location,.contact{text-align:center}
+.address{display:inline-block;background:#eee0ce;padding:25px;border-radius:14px;font-size:18px;margin-bottom:25px}
+.map{width:100%;max-width:900px;height:340px;border:0;border-radius:16px}
+.avis{background:#fff;border-radius:16px;padding:25px;height:100%;box-shadow:0 3px 10px #e2d2bd;text-align:center}
+.stars{color:#e0a100;font-size:20px}
+form{max-width:600px;margin:auto;text-align:left;background:#fff;padding:28px;border-radius:16px;box-shadow:0 3px 12px #d6c5b2}
+.whatsapp{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,.25);z-index:20}
+footer{background:#493326;color:#fff;text-align:center;padding:32px 10px}
+footer h3{letter-spacing:2px}
+@media(max-width:600px){
+header h1{font-size:27px}
+.hero{padding:80px 15px}
+.hero h2{font-size:30px}
+nav a{display:inline-block;margin:6px;font-size:13px}
+.card img{height:145px}
+.card h3{font-size:17px}
+.price{font-size:18px}
+.gallery{gap:12px}
+.gallery img{height:165px}
+section{padding:50px 14px}
+}
 </style>
 </head>
 <body>
 
-<header class="bg-brown text-white text-center py-4">
+<header>
 <h1>DAR AL FAKHHAR</h1>
 <p>L'ART DE LA POTERIE MAROCAINE</p>
 </header>
 
-<nav class="navbar navbar-expand-lg sticky-top" style="background:#e7d5bf">
-<div class="container">
-<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="menu">
-<ul class="navbar-nav mx-auto">
-<li class="nav-item"><a class="nav-link fw-bold" href="#accueil">Accueil</a></li>
-<li class="nav-item"><a class="nav-link fw-bold" href="#categories">Catégories</a></li>
-<li class="nav-item"><a class="nav-link fw-bold" href="#produits">Produits</a></li>
-<li class="nav-item"><a class="nav-link fw-bold" href="#galerie">Galerie</a></li>
-<li class="nav-item"><a class="nav-link fw-bold" href="#contact">Contact</a></li>
-</ul>
-</div>
-</div>
+<nav>
+<a href="#accueil">Accueil</a><a href="#categories">Catégories</a><a href="#produits">Produits</a><a href="#galerie">Galerie</a><a href="#histoire">Notre Histoire</a><a href="#avantages">Avantages</a><a href="#offres">Offres</a><a href="#localisation">Adresse</a><a href="#contact">Contact</a>
 </nav>
 
-<section class="hero d-flex align-items-center text-center" id="accueil">
-<div class="container">
-<h2 class="display-5 fw-bold">Bienvenue chez DAR AL FAKHHAR</h2>
-<p class="lead">Découvrez la beauté de la poterie marocaine traditionnelle.</p>
-<a href="#produits" class="btn btn-brown btn-lg">Découvrir nos produits</a>
+<section class="hero" id="accueil">
+<h2>Bienvenue chez DAR AL FAKHHAR</h2>
+<p>Découvrez la beauté et l'élégance de la poterie marocaine traditionnelle.</p>
+<p>Des objets authentiques, faits à la main, pour votre maison.</p>
+<a href="#produits" class="btn-main">Découvrir nos produits</a>
+</section>
+
+<section>
+<h2 class="section-title">La poterie marocaine</h2>
+<p class="subtitle">Explorez notre sélection de poterie traditionnelle et découvrez des objets qui apportent une touche marocaine à votre quotidien.</p>
+</section>
+
+<section id="categories">
+<h2 class="section-title">Nos catégories</h2>
+<p class="subtitle">Quatre familles de produits pour la cuisine et la maison.</p>
+<div class="container"><div class="row g-4">
+<div class="col-6 col-md-3"><div class="category"><h3>🍲 Tajines</h3><p>Articles pour la cuisine traditionnelle.</p></div></div>
+<div class="col-6 col-md-3"><div class="category"><h3>🏺 Poterie</h3><p>Objets en terre cuite.</p></div></div>
+<div class="col-6 col-md-3"><div class="category"><h3>🫙 Jarres</h3><p>Récipients traditionnels.</p></div></div>
+<div class="col-6 col-md-3"><div class="category"><h3>🍽️ Vaisselle</h3><p>Articles de table marocains.</p></div></div>
+</div></div>
+</section>
+
+<section class="products" id="produits">
+<h2 class="section-title">Nos produits</h2>
+<p class="subtitle">Nos pièces les plus demandées, avec leurs prix.</p>
+<div class="container"><div class="row g-4">
+<div class="col-6 col-md-3"><div class="card"><img src="https://i.etsystatic.com/64238266/r/il/ddb971/7952200744/il_fullxfull.7952200744_hcal.jpg" alt="Tajine marocain"><div class="card-body text-center"><span class="badge-promo">Populaire</span><h3>Tajine traditionnel</h3><p>Un article de cuisine marocaine.</p><p class="price">70 DH</p><a href="#commande" class="btn-main">Commander</a></div></div></div>
+<div class="col-6 col-md-3"><div class="card"><img src="https://bsahashop.com/cdn/shop/files/AEC1281C-23F2-4F79-81DB-378ED578A6AF.jpg?v=1708717296&width=1200" alt="Qodra traditionnelle"><div class="card-body text-center"><span class="badge-promo">Fait main</span><h3>Qodra traditionnelle</h3><p>Une pièce en terre cuite.</p><p class="price">60 DH</p><a href="#commande" class="btn-main">Commander</a></div></div></div>
+<div class="col-6 col-md-3"><div class="card"><img src="https://www.zaytunamart.ca/cdn/shop/files/traditional-moroccan-terracotta-water-jar-2l-authentic-clay-pitcher-455406.jpg?v=1750418429" alt="Qolla marocaine"><div class="card-body text-center"><span class="badge-promo">Traditionnel</span><h3>Qolla traditionnelle</h3><p>Un récipient traditionnel.</p><p class="price">40 DH</p><a href="#commande" class="btn-main">Commander</a></div></div></div>
+<div class="col-6 col-md-3"><div class="card"><img src="https://media.adeo.com/mkp/abaa927d7f291239bf4ad41414cfb2a3/media.jpeg?fit=bounds&format=jpg&height=3000&quality=80&width=3000" alt="Kessaa marocaine"><div class="card-body text-center"><span class="badge-promo">Nouveau</span><h3>Kessaa traditionnelle</h3><p>Une pièce de vaisselle marocaine.</p><p class="price">50 DH</p><a href="#commande" class="btn-main">Commander</a></div></div></div>
+</div></div>
+</section>
+
+<section id="galerie">
+<h2 class="section-title">Galerie photos</h2>
+<p class="subtitle">L'artisan au travail et nos pièces en terre cuite.</p>
+<div class="gallery">
+<img src="https://images.pexels.com/photos/32422996/pexels-photo-32422996/free-photo-of-artisan-creating-pottery-in-marrakech-studio.jpeg?auto=compress&dpr=1&w=1000" alt="Artisan travaillant l'argile">
+<img src="https://cdn.pixabay.com/photo/2023/07/07/14/20/pottery-8112710_1280.jpg" alt="Fabrication artisanale de poterie">
+<img src="https://images.pexels.com/photos/34529131/pexels-photo-34529131/free-photo-of-traditional-pottery-display-in-moroccan-market.jpeg?auto=compress&dpr=1&w=1000" alt="Poterie traditionnelle marocaine">
+<img src="https://assets.ad-magazin.de/photos/628237a72096955a084b898e/4:3/w_1399,h_1049,c_limit/Rif-Keramik-Rote-Vasen.jpg" alt="Vases traditionnels en céramique">
 </div>
 </section>
 
-<section class="container py-5" id="categories">
-<h2 class="text-center mb-4">Nos catégories</h2>
-<div class="row g-3 text-center">
-<div class="col-md-3"><div class="card p-4 h-100"><h3 class="text-brown">Tajines</h3><p>Cuisine traditionnelle.</p></div></div>
-<div class="col-md-3"><div class="card p-4 h-100"><h3 class="text-brown">Poterie</h3><p>Objets en terre cuite.</p></div></div>
-<div class="col-md-3"><div class="card p-4 h-100"><h3 class="text-brown">Jarres</h3><p>Récipients traditionnels.</p></div></div>
-<div class="col-md-3"><div class="card p-4 h-100"><h3 class="text-brown">Vaisselle</h3><p>Articles de table marocains.</p></div></div>
-</div>
+<section id="histoire">
+<h2 class="section-title">Notre Histoire</h2>
+<p class="subtitle">À El Bhalil, la poterie se transmet de génération en génération. Chaque pièce de DAR AL FAKHHAR est façonnée à la main avec l'argile de la région, puis cuite lentement pour garder son authenticité.</p>
 </section>
 
-<section class="py-5" id="produits" style="background:#eee0ce">
-<div class="container">
-<h2 class="text-center mb-4">Nos produits</h2>
-<div class="row g-4">
-<div class="col-md-3"><div class="card h-100 text-center"><img src="https://i.etsystatic.com/64238266/r/il/ddb971/7952200744/il_fullxfull.7952200744_hcal.jpg" class="card-img-top"><div class="card-body"><h5>Tajine traditionnel</h5><p class="fw-bold text-brown fs-5">70 DH</p><button class="btn btn-brown">Acheter</button></div></div></div>
-<div class="col-md-3"><div class="card h-100 text-center"><img src="https://bsahashop.com/cdn/shop/files/AEC1281C-23F2-4F79-81DB-378ED578A6AF.jpg?v=1708717296&width=1200" class="card-img-top"><div class="card-body"><h5>Qodra traditionnelle</h5><p class="fw-bold text-brown fs-5">60 DH</p><button class="btn btn-brown">Acheter</button></div></div></div>
-<div class="col-md-3"><div class="card h-100 text-center"><img src="https://www.zaytunamart.ca/cdn/shop/files/traditional-moroccan-terracotta-water-jar-2l-authentic-clay-pitcher-455406.jpg?v=1750418429" class="card-img-top"><div class="card-body"><h5>Qolla traditionnelle</h5><p class="fw-bold text-brown fs-5">40 DH</p><button class="btn btn-brown">Acheter</button></div></div></div>
-<div class="col-md-3"><div class="card h-100 text-center"><img src="https://media.adeo.com/mkp/abaa927d7f291239bf4ad41414cfb2a3/media.jpeg?fit=bounds&format=jpg&height=3000&quality=80&width=3000" class="card-img-top"><div class="card-body"><h5>Kessaa traditionnelle</h5><p class="fw-bold text-brown fs-5">50 DH</p><button class="btn btn-brown">Acheter</button></div></div></div>
-</div>
-</div>
+<section class="advantages" id="avantages">
+<h2 class="section-title">Pourquoi nous choisir ?</h2>
+<p class="subtitle">La qualité artisanale, au juste prix.</p>
+<div class="container"><div class="row g-4">
+<div class="col-md-4"><div class="advantage"><h3>Produits traditionnels</h3><p>Une sélection inspirée de l'artisanat marocain.</p></div></div>
+<div class="col-md-4"><div class="advantage"><h3>Prix accessibles</h3><p>Des prix adaptés à différents budgets.</p></div></div>
+<div class="col-md-4"><div class="advantage"><h3>Style authentique</h3><p>Une touche traditionnelle pour votre maison.</p></div></div>
+</div></div>
 </section>
 
-<section class="container py-5 gallery" id="galerie">
-<h2 class="text-center mb-4">Galerie photos</h2>
-<div class="row g-3">
-<div class="col-md-6"><img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1000" class="img-fluid rounded w-100"></div>
-<div class="col-md-6"><img src="https://images.pexels.com/photos/32422996/pexels-photo-32422996/free-photo-of-artisan-creating-pottery-in-marrakech-studio.jpeg?auto=compress&dpr=1&w=1000" class="img-fluid rounded w-100"></div>
-<div class="col-md-6"><img src="https://images.pexels.com/photos/34529131/pexels-photo-34529131/free-photo-of-traditional-pottery-display-in-moroccan-market.jpeg?auto=compress&dpr=1&w=1000" class="img-fluid rounded w-100"></div>
-<div class="col-md-6"><img src="https://cdn.pixabay.com/photo/2023/07/07/14/20/pottery-8112710_1280.jpg" class="img-fluid rounded w-100"></div>
-</div>
+<section>
+<h2 class="section-title">Avis de nos clients</h2>
+<p class="subtitle">Ce que disent les visiteurs de notre atelier.</p>
+<div class="container"><div class="row g-4">
+<div class="col-md-4"><div class="avis"><p class="stars">★★★★★</p><p>« Un tajine magnifique, on sent le travail fait à la main. »</p><strong>Salma, Fès</strong></div></div>
+<div class="col-md-4"><div class="avis"><p class="stars">★★★★★</p><p>« Des prix très corrects et un accueil chaleureux. »</p><strong>Youssef, Sefrou</strong></div></div>
+<div class="col-md-4"><div class="avis"><p class="stars">★★★★★</p><p>« La qolla garde l'eau fraîche, comme autrefois. »</p><strong>Fatima, El Bhalil</strong></div></div>
+</div></div>
 </section>
 
-<section class="bg-brown text-white text-center py-5">
+<section class="offers" id="offres">
 <h2>Nos offres</h2>
-<p>Notre collection traditionnelle à des prix accessibles.</p>
-<a href="#produits" class="btn btn-light">Voir notre collection</a>
+<p>Découvrez notre collection de poterie traditionnelle à des prix accessibles.</p>
+<a href="#produits" class="btn-main">Voir notre collection</a>
 </section>
 
-<section class="container text-center py-5" id="contact">
-<h2>Contactez-nous</h2>
-<p>📍 Hay Al Khandak, El Bhalil, Sefrou, Maroc</p>
+<section id="commande">
+<h2 class="section-title">Passer une commande</h2>
+<p class="subtitle">Remplissez ce formulaire, nous vous répondrons rapidement.</p>
+<form>
+<label class="form-label">Nom complet</label>
+<input class="form-control mb-3" type="text" placeholder="Votre nom" required>
+<label class="form-label">Téléphone</label>
+<input class="form-control mb-3" type="tel" placeholder="06 XX XX XX XX" required>
+<label class="form-label">Produit</label>
+<select class="form-select mb-3"><option>Tajine traditionnel - 70 DH</option><option>Qodra traditionnelle - 60 DH</option><option>Qolla traditionnelle - 40 DH</option><option>Kessaa traditionnelle - 50 DH</option></select>
+<label class="form-label">Message</label>
+<textarea class="form-control mb-3" rows="3" placeholder="Votre message"></textarea>
+<button class="btn-main w-100" type="submit">Envoyer la commande</button>
+</form>
 </section>
 
-<footer class="bg-brown text-white text-center py-4">
+<section class="location" id="localisation">
+<h2 class="section-title">Notre adresse</h2>
+<p class="subtitle">Venez nous rendre visite à l'atelier.</p>
+<div class="address">📍 Hay Al Khandak<br>El Bhalil, Sefrou, Maroc</div><br>
+<iframe class="map" src="https://www.google.com/maps?q=El+Bhalil,+Sefrou,+Maroc&output=embed" loading="lazy"></iframe>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="section-title">Contactez-nous</h2>
+<p>Vous souhaitez découvrir nos produits ?</p>
+<p>Nous serons heureux de vous accueillir !</p>
+<p>📍 Hay Al Khandak, El Bhalil, Sefrou</p>
+</section>
+
+<footer>
 <h3>DAR AL FAKHHAR</h3>
+<p>L'art de la poterie marocaine</p>
 <p>© 2026 DAR AL FAKHHAR</p>
 </footer>
 
+<a class="whatsapp" href="#contact">💬 WhatsApp</a>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
